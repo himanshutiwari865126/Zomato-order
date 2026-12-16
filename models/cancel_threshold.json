@@ -1,0 +1,7 @@
+{
+  "threshold": 0.6,
+  "model": "e_xgboost_weighted",
+  "cost_false_negative_inr": 120,
+  "cost_false_positive_inr": 15,
+  "chosen_on": "training out-of-fold predictions"
+}

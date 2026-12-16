@@ -1,0 +1,10 @@
+[
+ {"question": "Do you deliver to London?", "type": "near"},
+ {"question": "Can I book a table for dinner at the restaurant?", "type": "near"},
+ {"question": "What is the calorie count of the butter chicken?", "type": "near"},
+ {"question": "Is there a student discount on food orders?", "type": "near"},
+ {"question": "Can my rider also pick up my groceries on the way?", "type": "near"},
+ {"question": "What is the capital of France?", "type": "far"},
+ {"question": "Who won the last cricket world cup?", "type": "far"},
+ {"question": "How do I solve a quadratic equation?", "type": "far"}
+]
